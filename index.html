@@ -676,7 +676,9 @@
       .about-grid, .contact-wrap { grid-template-columns: 1fr; gap: 2.5rem; }
       section { padding: 4rem 1.25rem; }
     }
-  .portfolio-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.portfolio-project{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.6rem;display:flex;flex-direction:column;gap:.8rem}.portfolio-project h3{font:700 1.25rem var(--font-display)}.portfolio-project p{color:var(--text-muted);font-size:.94rem}.portfolio-project small,.portfolio-project a{color:var(--neon-cyan)}.portfolio-project a{margin-top:auto;font-weight:600}.portfolio-status{font:500 .72rem var(--font-mono);color:#2acda5}.portfolio-status.pending{color:var(--text-muted)}@media(max-width:720px){.portfolio-projects{grid-template-columns:1fr}}</style>
+  .portfolio-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.portfolio-project{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.6rem;display:flex;flex-direction:column;gap:.8rem}.portfolio-project h3{font:700 1.25rem var(--font-display)}.portfolio-project p{color:var(--text-muted);font-size:.94rem}.portfolio-project small,.portfolio-project a{color:var(--neon-cyan)}.portfolio-project a{margin-top:auto;font-weight:600}.portfolio-status{font:500 .72rem var(--font-mono);color:#2acda5}.portfolio-status.pending{color:var(--text-muted)}@media(max-width:720px){.portfolio-projects{grid-template-columns:1fr}}
+.stack-group{margin-top:2rem}.stack-group h3{font:600 1.1rem var(--font-display);margin-bottom:1rem;color:var(--text)}.stack-grid .stack-item{min-height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;border-top:2px solid var(--tech-color)}.stack-grid .stack-item:hover{border-color:var(--tech-color);transform:translateY(-4px)}.stack-icon img{width:32px;height:32px;object-fit:contain}.tech-mark{font:700 .85rem var(--font-mono);color:var(--tech-color);display:inline-grid;place-items:center;width:38px;height:32px;border:1px solid var(--tech-color);border-radius:6px}.stack-name{color:var(--text);letter-spacing:0}.portfolio-project p{color:var(--text);opacity:.85}section[id]{scroll-margin-top:85px}
+</style>
 </head>
 <body>
 
@@ -807,61 +809,47 @@
 </section>
 
 <!-- ── TECH STACK ──────────────────────────────────────────────── -->
-<section id="stack">
-  <div class="container">
-    <div class="reveal">
-      <p class="section-label" data-i18n="stack.label">// tech stack</p>
-      <h2 class="section-title" data-i18n="stack.title">Tecnologías que utilizo</h2>
-      <div class="section-sep"></div>
-    </div>
-    <div class="stack-grid reveal"><div class="stack-item"><div class="stack-name">Python</div></div>
-<div class="stack-item"><div class="stack-name">pandas</div></div>
-<div class="stack-item"><div class="stack-name">SQL</div></div>
-<div class="stack-item"><div class="stack-name">MySQL</div></div>
-<div class="stack-item"><div class="stack-name">MySQL Workbench</div></div>
-<div class="stack-item"><div class="stack-name">R</div></div>
-<div class="stack-item"><div class="stack-name">RStudio</div></div>
-<div class="stack-item"><div class="stack-name">Power BI</div></div>
-<div class="stack-item"><div class="stack-name">DAX</div></div>
-<div class="stack-item"><div class="stack-name">Excel</div></div>
-<div class="stack-item"><div class="stack-name">Matplotlib</div></div>
-<div class="stack-item"><div class="stack-name">Java</div></div>
-<div class="stack-item"><div class="stack-name">JavaScript</div></div>
-<div class="stack-item"><div class="stack-name">React / Next.js</div></div>
-<div class="stack-item"><div class="stack-name">Node.js / Express</div></div>
-<div class="stack-item"><div class="stack-name">MongoDB</div></div>
-<div class="stack-item"><div class="stack-name">HTML / CSS</div></div>
-<div class="stack-item"><div class="stack-name">Git / GitHub</div></div>
-<div class="stack-item"><div class="stack-name">Linux / Ubuntu Server</div></div>
-<div class="stack-item"><div class="stack-name">Apache</div></div></div>
-<div class="stack-item"><div class="stack-name">pandas</div></div>
-<div class="stack-item"><div class="stack-name">SQL</div></div>
-<div class="stack-item"><div class="stack-name">MySQL</div></div>
-<div class="stack-item"><div class="stack-name">R</div></div>
-<div class="stack-item"><div class="stack-name">Power BI</div></div>
-<div class="stack-item"><div class="stack-name">DAX</div></div>
-<div class="stack-item"><div class="stack-name">Excel</div></div>
-<div class="stack-item"><div class="stack-name">Matplotlib</div></div>
-<div class="stack-item"><div class="stack-name">Git / GitHub</div></div>
-<div class="stack-item"><div class="stack-name">Java</div></div>
-<div class="stack-item"><div class="stack-name">React / Next.js</div></div>
-<div class="stack-item"><div class="stack-name">Node.js</div></div>
-<div class="stack-item"><div class="stack-name">Linux</div></div></div>
-  </div>
-</section>
+<section id="stack"><div class="container"><div class="reveal"><p class="section-label" data-i18n="stack.label">// tech stack</p><h2 class="section-title" data-i18n="stack.title">Tecnologías que utilizo</h2><div class="section-sep"></div></div><div class="stack-group reveal"><h3 data-i18n="stack.data">Análisis de datos y BI</h3><div class="stack-grid"><div class="stack-item" style="--tech-color:#3776AB"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('Python'))"></div><div class="stack-name">Python</div></div>
+<div class="stack-item" style="--tech-color:#7765B5"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/pandas/7765B5" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('pandas'))"></div><div class="stack-name">pandas</div></div>
+<div class="stack-item" style="--tech-color:#38BDF8"><div class="stack-icon" aria-hidden="true"><span class="tech-mark">SQL</span></div><div class="stack-name">SQL</div></div>
+<div class="stack-item" style="--tech-color:#4479A1"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('MySQL'))"></div><div class="stack-name">MySQL</div></div>
+<div class="stack-item" style="--tech-color:#4479A1"><div class="stack-icon" aria-hidden="true"><span class="tech-mark">DB</span></div><div class="stack-name">MySQL Workbench</div></div>
+<div class="stack-item" style="--tech-color:#276DC3"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/r/276DC3" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('R'))"></div><div class="stack-name">R</div></div>
+<div class="stack-item" style="--tech-color:#75AADB"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/rstudioide/75AADB" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('RStudio'))"></div><div class="stack-name">RStudio</div></div>
+<div class="stack-item" style="--tech-color:#F2C811"><div class="stack-icon" aria-hidden="true"><span class="tech-mark">BI</span></div><div class="stack-name">Power BI</div></div>
+<div class="stack-item" style="--tech-color:#F2C811"><div class="stack-icon" aria-hidden="true"><span class="tech-mark">DAX</span></div><div class="stack-name">DAX</div></div>
+<div class="stack-item" style="--tech-color:#217346"><div class="stack-icon" aria-hidden="true"><span class="tech-mark">XL</span></div><div class="stack-name">Excel</div></div>
+<div class="stack-item" style="--tech-color:#31A8B5"><div class="stack-icon" aria-hidden="true"><span class="tech-mark">MPL</span></div><div class="stack-name">Matplotlib</div></div></div></div>
+<div class="stack-group reveal"><h3 data-i18n="stack.code">Desarrollo de software</h3><div class="stack-grid"><div class="stack-item" style="--tech-color:#E76F00"><div class="stack-icon" aria-hidden="true"><span class="tech-mark">Java</span></div><div class="stack-name">Java</div></div>
+<div class="stack-item" style="--tech-color:#F7DF1E"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('JavaScript'))"></div><div class="stack-name">JavaScript</div></div>
+<div class="stack-item" style="--tech-color:#61DAFB"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('React'))"></div><div class="stack-name">React</div></div>
+<div class="stack-item" style="--tech-color:#888888"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/nextdotjs/888888" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('Next.js'))"></div><div class="stack-name">Next.js</div></div>
+<div class="stack-item" style="--tech-color:#5FA04E"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('Node.js'))"></div><div class="stack-name">Node.js</div></div>
+<div class="stack-item" style="--tech-color:#888888"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/express/888888" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('Express'))"></div><div class="stack-name">Express</div></div>
+<div class="stack-item" style="--tech-color:#47A248"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('MongoDB'))"></div><div class="stack-name">MongoDB</div></div>
+<div class="stack-item" style="--tech-color:#E34F26"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('HTML'))"></div><div class="stack-name">HTML</div></div>
+<div class="stack-item" style="--tech-color:#663399"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/css/663399" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('CSS'))"></div><div class="stack-name">CSS</div></div></div></div>
+<div class="stack-group reveal"><h3 data-i18n="stack.infra">Infraestructura y herramientas</h3><div class="stack-grid"><div class="stack-item" style="--tech-color:#F05032"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/git/F05032" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('Git'))"></div><div class="stack-name">Git</div></div>
+<div class="stack-item" style="--tech-color:#888888"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/github/888888" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('GitHub'))"></div><div class="stack-name">GitHub</div></div>
+<div class="stack-item" style="--tech-color:#FCC624"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('Linux'))"></div><div class="stack-name">Linux</div></div>
+<div class="stack-item" style="--tech-color:#E95420"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('Ubuntu Server'))"></div><div class="stack-name">Ubuntu Server</div></div>
+<div class="stack-item" style="--tech-color:#D22128"><div class="stack-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/apache/D22128" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('Apache'))"></div><div class="stack-name">Apache</div></div></div></div></div></section>
 
 <!-- ── PROJECTS ────────────────────────────────────────────────── -->
 <section id="projects">
   <div class="container">
     <div class="reveal">
       <p class="section-label" data-i18n="proj.label">// projects</p>
-      <h2 class="section-title" data-i18n="proj.title">My <em>Work</em></h2>
+      <h2 class="section-title" data-i18n="proj.title">Proyectos destacados</h2>
       <div class="section-sep"></div>
     </div>
     <div class="portfolio-projects reveal">
       <article class="portfolio-project" style="grid-column:1/-1"><span class="portfolio-status" data-i18n="proj.verified">Caso de análisis</span><h3 data-i18n="proj.olist.title">E-Commerce Business Analytics — Olist</h3><p data-i18n="proj.olist.desc">Análisis integral de 99.441 pedidos del comercio electrónico brasileño. Validé la calidad de datos, construí vistas SQL, reconcilié resultados en R y desarrollé un dashboard ejecutivo en Power BI. La satisfacción promedio fue de 4,29/5 en entregas puntuales frente a 2,27/5 en entregas tardías.</p><small>Python · pandas · MySQL · SQL · R · Power BI · DAX</small><img src="https://raw.githubusercontent.com/Bramart96/ecommerce-data-quality/main/powerbi/Dashboard.png" alt="Olist Power BI executive dashboard" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--border)"><a href="https://github.com/Bramart96/ecommerce-data-quality" target="_blank" rel="noopener noreferrer" data-i18n="proj.view">Ver repositorio ↗</a></article>
       <article class="portfolio-project"><h3 data-i18n="proj.sales.title">Análisis de ventas con Python</h3><p data-i18n="proj.sales.desc">Análisis exploratorio de 366 registros diarios de ventas de 2024 con pandas y Matplotlib.</p><small>Python · pandas · Matplotlib</small><a href="https://github.com/Bramart96/analisis-ventas-python" target="_blank" rel="noopener noreferrer" data-i18n="proj.view">Ver repositorio ↗</a></article>
-      <article class="portfolio-project"><a href="https://github.com/Bramart96?tab=repositories" target="_blank" rel="noopener noreferrer" data-i18n="proj.more">Explorar otros proyectos técnicos en GitHub ↗</a></article>
+      <article class="portfolio-project"><span class="portfolio-status" data-i18n="proj.support">Proyecto técnico</span><h3 data-i18n="proj.vac.title">Gestión de solicitudes de vacaciones</h3><p data-i18n="proj.vac.desc">Automaticé la consulta de empleados, validación de saldos y persistencia en Excel con Python. Documenté el flujo de aprobación y las pruebas funcionales.</p><small>Python · pandas · Excel · BPMN</small><a href="https://github.com/Bramart96/gestion-solicitudes-vacaciones" target="_blank" rel="noopener noreferrer" data-i18n="proj.view">Ver repositorio ↗</a></article>
+<article class="portfolio-project"><span class="portfolio-status" data-i18n="proj.support">Proyecto técnico</span><h3 data-i18n="proj.db.title">FoodStore — Base de datos relacional</h3><p data-i18n="proj.db.desc">Modelo relacional MySQL con 9.900 productos, consultas analíticas, índices, vistas y control de transacciones. Proyecto universitario.</p><small>MySQL · SQL · MySQL Workbench</small><a href="https://github.com/Bramart96/FoodStore-Bases-de-Datos-I-UTN" target="_blank" rel="noopener noreferrer" data-i18n="proj.view">Ver repositorio ↗</a></article>
+<article class="portfolio-project"><span class="portfolio-status" data-i18n="proj.support">Proyecto técnico</span><h3 data-i18n="proj.countries.title">Gestión de datos de países</h3><p data-i18n="proj.countries.desc">Aplicación modular en Python para validar, filtrar, ordenar y calcular estadísticas sobre datos CSV. Proyecto universitario.</p><small>Python · CSV</small><a href="https://github.com/Bramart96/gestion-datos-paises" target="_blank" rel="noopener noreferrer" data-i18n="proj.view">Ver repositorio ↗</a></article>
+<article class="portfolio-project"><span class="portfolio-status" data-i18n="proj.support">Proyecto técnico</span><h3 data-i18n="proj.hospital.title">Sistema de gestión hospitalaria</h3><p data-i18n="proj.hospital.desc">Modelo orientado a objetos en Java para citas y recursos hospitalarios, con 106 verificaciones correctas documentadas. Proyecto universitario.</p><small>Java · POO</small><a href="https://github.com/Bramart96/SistemaGestionHospitalaria-ProgramacionII-UTN" target="_blank" rel="noopener noreferrer" data-i18n="proj.view">Ver repositorio ↗</a></article><article class="portfolio-project"><a href="https://github.com/Bramart96?tab=repositories" target="_blank" rel="noopener noreferrer" data-i18n="proj.more">Explorar todos los repositorios en GitHub ↗</a></article>
     </div>
   </div>
 </section>
@@ -944,7 +932,7 @@
   "stack.label": "// tech stack",
   "stack.title": "Technologies I use",
   "proj.label": "// projects",
-  "proj.title": "Selected projects",
+  "proj.title": "Featured projects",
   "proj.verified": "Case study",
   "proj.view": "View repository ↗",
   "proj.sales.title": "Sales Analysis with Python",
@@ -955,11 +943,23 @@
   "footer.year": "2026",
   "proj.olist.title": "E-Commerce Business Analytics — Olist",
   "proj.olist.desc": "End-to-end analysis of 99,441 Brazilian e-commerce orders. I validated data quality, built SQL analytical views, reconciled results in R and developed a Power BI executive dashboard. On-time deliveries averaged 4.29/5 in satisfaction versus 2.27/5 for late deliveries.",
-  "proj.more": "Explore other technical projects on GitHub ↗",
+  "proj.more": "Explore all repositories on GitHub ↗",
   "fact.orders": "Orders analyzed in Olist",
   "fact.stack": "Core analytics disciplines",
   "fact.focus": "Career focus",
-  "fact.study": "University training"
+  "fact.study": "University training",
+  "stack.data": "Data analytics & BI",
+  "stack.code": "Software development",
+  "stack.infra": "Infrastructure & tools",
+  "proj.vac.title": "Vacation Request Management",
+  "proj.vac.desc": "Automated employee lookup, leave-balance validation and Excel persistence with Python. Documented the approval workflow and functional tests.",
+  "proj.db.title": "FoodStore — Relational Database",
+  "proj.db.desc": "MySQL relational model with 9,900 products, analytical queries, indexes, views and transaction controls. University project.",
+  "proj.countries.title": "Country Data Management",
+  "proj.countries.desc": "Modular Python application for CSV data validation, filtering, sorting and descriptive statistics. University project.",
+  "proj.hospital.title": "Hospital Management System",
+  "proj.hospital.desc": "Java object-oriented model of appointments and hospital resources, with 106 documented successful checks. University project.",
+  "proj.support": "Technical project"
 }, es: {
   "nav.about": "Sobre mí",
   "nav.exp": "Formación",
@@ -993,7 +993,7 @@
   "stack.label": "// tech stack",
   "stack.title": "Tecnologías que utilizo",
   "proj.label": "// proyectos",
-  "proj.title": "Proyectos seleccionados",
+  "proj.title": "Proyectos destacados",
   "contact.label": "// contacto",
   "contact.title": "Conectemos",
   "contact.heading": "Busco oportunidades junior en análisis de datos, BI y reporting. Podés contactarme por LinkedIn o consultar mis proyectos en GitHub.",
@@ -1004,11 +1004,23 @@
   "proj.olist.desc": "Análisis integral de 99.441 pedidos del comercio electrónico brasileño. Validé la calidad de datos, construí vistas SQL, reconcilié resultados en R y desarrollé un dashboard ejecutivo en Power BI. La satisfacción promedio fue de 4,29/5 en entregas puntuales frente a 2,27/5 en entregas tardías.",
   "proj.sales.title": "Análisis de ventas con Python",
   "proj.sales.desc": "Análisis exploratorio de 366 registros diarios de ventas de 2024 con pandas y Matplotlib.",
-  "proj.more": "Explorar otros proyectos técnicos en GitHub ↗",
+  "proj.more": "Explorar todos los repositorios en GitHub ↗",
   "fact.orders": "Pedidos analizados en Olist",
   "fact.stack": "Disciplinas centrales de análisis",
   "fact.focus": "Orientación profesional",
-  "fact.study": "Formación universitaria"
+  "fact.study": "Formación universitaria",
+  "stack.data": "Análisis de datos y BI",
+  "stack.code": "Desarrollo de software",
+  "stack.infra": "Infraestructura y herramientas",
+  "proj.vac.title": "Gestión de solicitudes de vacaciones",
+  "proj.vac.desc": "Automaticé la consulta de empleados, validación de saldos y persistencia en Excel con Python. Documenté el flujo de aprobación y las pruebas funcionales.",
+  "proj.db.title": "FoodStore — Base de datos relacional",
+  "proj.db.desc": "Modelo relacional MySQL con 9.900 productos, consultas analíticas, índices, vistas y control de transacciones. Proyecto universitario.",
+  "proj.countries.title": "Gestión de datos de países",
+  "proj.countries.desc": "Aplicación modular en Python para validar, filtrar, ordenar y calcular estadísticas sobre datos CSV. Proyecto universitario.",
+  "proj.hospital.title": "Sistema de gestión hospitalaria",
+  "proj.hospital.desc": "Modelo orientado a objetos en Java para citas y recursos hospitalarios, con 106 verificaciones correctas documentadas. Proyecto universitario.",
+  "proj.support": "Proyecto técnico"
 } };
 
   let currentLang = 'es';
